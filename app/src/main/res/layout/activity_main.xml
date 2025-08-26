@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_nude">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Video Storage App"
+        android:textSize="28sp"
+        android:textColor="#7B4F42"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btn_pick_video"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="Pick Video"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#DFA2A2"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"
+        android:stateListAnimator="@null"
+        android:clipToOutline="true"
+        android:elevation="6dp"
+        android:radius="30dp"/>
+
+    <Button
+        android:id="@+id/btn_upload_video"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="Upload Video"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#BFA6A0"
+        android:textSize="18sp"
+        android:enabled="false"
+        android:stateListAnimator="@null"
+        android:clipToOutline="true"
+        android:elevation="6dp"
+        android:radius="30dp"/>
+</LinearLayout>
